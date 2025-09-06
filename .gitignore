@@ -1,0 +1,18 @@
+# Laravel specific
+/vendor
+/node_modules
+.env*
+/storage/*.key
+/database/*.sqlite
+/public/storage
+/public/hot
+/public/build
+.phpunit.result.cache
+.phpactor.json
+.phpunit.cache
+
+# IDE/editor/OS
+/.vscode
+/.idea
+.DS_Store
+Thumbs.db
